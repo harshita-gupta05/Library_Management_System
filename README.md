@@ -48,8 +48,6 @@ The objective of this project is to apply Python programming concepts to develop
 
 Harshita Gupta
 
-B.Tech – Artificial Intelligence and Data Science
-
 GitHub: "@harshita-gupta05" (https://github.com/harshita-gupta05)
 
 ---
