@@ -56,7 +56,7 @@ The objective of this project is to apply Python programming concepts to develop
 
 Harshita Gupta
 
-GitHub: "@harshita-gupta05" (https://github.com/harshita-gupta05)
+GitHub: (https://github.com/harshita-gupta05)
 
 ---
 
